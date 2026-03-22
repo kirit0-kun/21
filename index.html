@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flores Amarillas by Alex Dev</title>
+
+     <!-- 
+
+Contáctame:
+
+    * Invitame un café
+ https://buymeacoffee.com/alexx.dev
+
+    * Portafolio Web
+ https://alexxdev.vercel.app
+
+    * Sigueme en tiktok
+ https://www.tiktok.com/@alexx.dev?is_from_webapp=1&sender_device=pc 
+ 
+    *Canal de WhatsApp
+ https://whatsapp.com/channel/0029VazQEXq90x2vIdNkrH1p
+
+ 
+ WhatsApp: +52 1 55 6628 1018
+
+-->
+
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden; 
+            font-family: sans-serif;
+        }
+
+        #pantalla1 {
+            width: 100vw;
+            height: 100vh;
+            background-image: url('fondo.png');
+            background-size: cover;
+            background-position: center;
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            transition: opacity 0.4s ease-out; 
+        }
+
+        #sobre {
+            width: 650px; 
+            cursor: pointer;
+            transition: transform 0.2s ease;
+            margin-top: 100px;
+        }
+
+        #sobre:hover {
+            transform: scale(1.05); 
+        }
+
+        #pantalla2 {
+            width: 100vw;
+            height: 100vh;
+            background-image: url('fondo.gif');
+            background-size: cover;
+            background-position: center;
+            
+            display: none; 
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="pantalla1">
+        <img src="sobre.png" id="sobre" alt="Sobre animado">
+    </div>
+
+    <div id="pantalla2">
+        </div>
+
+    <script>
+    const pantalla1 = document.getElementById('pantalla1');
+    const pantalla2 = document.getElementById('pantalla2');
+    const sobre = document.getElementById('sobre');
+
+    const abrirSobre = () => {
+        pantalla1.style.opacity = '0'; 
+        
+        setTimeout(() => {
+            pantalla1.style.display = 'none';
+            pantalla2.style.display = 'flex'; 
+        }, 400); 
+    };
+
+    sobre.addEventListener('click', abrirSobre);
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' && pantalla1.style.display !== 'none') {
+            abrirSobre();
+        }
+    });
+</script>
+</body>
+
+ <!-- 
+
+Contáctame:
+
+    * Invitame un café
+ https://buymeacoffee.com/alexx.dev
+
+    * Portafolio Web
+ https://alexxdev.vercel.app
+
+    * Sigueme en tiktok
+ https://www.tiktok.com/@alexx.dev?is_from_webapp=1&sender_device=pc 
+ 
+    *Canal de WhatsApp
+ https://whatsapp.com/channel/0029VazQEXq90x2vIdNkrH1p
+
+ 
+ WhatsApp: +52 1 55 6628 1018
+
+-->
+
+</html>
